@@ -1,1 +1,2 @@
-Welcome to the endless-rejuvenation wiki!
+### Welcome to the endless-rejuvenation wiki!
+[Contribution Guidelines](./)
