@@ -1,3 +1,6 @@
 ### Welcome to the endless-rejuvenation wiki!
 This is a general reference for this repository.
-[Contribution Guidelines](./contributing)
+
+[Contribution Guidelines](./Contributing)
+
+[Code Style Guidelines](./Code-Style-Guidelines)
