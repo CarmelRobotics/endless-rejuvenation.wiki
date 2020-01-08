@@ -1,2 +1,2 @@
 ### Welcome to the endless-rejuvenation wiki!
-[Contribution Guidelines](./)
+[Contribution Guidelines](./contributing)
