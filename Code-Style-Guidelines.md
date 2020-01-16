@@ -1,8 +1,8 @@
-// https://medium.com/@rhamedy/a-short-summary-of-java-coding-best-practices-31283d0167d3
+https://medium.com/@rhamedy/a-short-summary-of-java-coding-best-practices-31283d0167d3
 
-// https://www.codejava.net/coding/10-java-core-best-practices-every-java-programmer-should-know
+https://www.codejava.net/coding/10-java-core-best-practices-every-java-programmer-should-know
 
-// https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-beginners.html
+https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-beginners.html
 
 # Source Files
 * A file should be fewer than 2,000 lines of code
@@ -21,5 +21,4 @@
 # Prefer and Avoid
 * **Indentation:** stick to tabs and stay consistent, spacing is important to make your code legible
 * **Line Length:** Up to 70 to 120 characters, depending on the affect on its readability. Avoid horizontal scrolling within your code. Also place line breaks after commas or operators
-* ## Methods
-* 
+*
