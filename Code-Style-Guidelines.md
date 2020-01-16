@@ -16,4 +16,4 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 
 * **Constants** should be `uppercase` with an underscore between each word i.e., `int MIN_WIDTH = 44;`
 
-* 
+* **Variables** describe what the variable contains, attempt to keep the name short and avoid using metadata within the name
