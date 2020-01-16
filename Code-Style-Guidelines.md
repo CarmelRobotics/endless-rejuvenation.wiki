@@ -21,4 +21,4 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 # Prefer and Avoid
 * **Indentation:** stick to tabs and stay consistent, spacing is important to make your code legible
 * **Line Length:** Up to 70 to 120 characters, depending on the affect on its readability. Avoid horizontal scrolling within your code
-## Methods
+* ## Methods
