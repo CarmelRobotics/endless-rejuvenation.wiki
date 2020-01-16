@@ -1,5 +1,3 @@
-`Placeholder`
-
 https://medium.com/@rhamedy/a-short-summary-of-java-coding-best-practices-31283d0167d3
 
 https://www.codejava.net/coding/10-java-core-best-practices-every-java-programmer-should-know
@@ -11,4 +9,4 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 * The source file is organized with **documentation** comment, **package** declaration, followed by a **class** comment, imports grouped (static last), class/interface signature
 
 # Naming
-* **File Names** should be *CamelCase* ending with `.Java` matching the class name
+* **File Names** should be `CamelCase` ending with `.Java` matching the class name
