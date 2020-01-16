@@ -6,6 +6,7 @@ https://www.codejava.net/coding/10-java-core-best-practices-every-java-programme
 
 https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-beginners.html
 
-# Source File
+# Source Files
 * A file should be fewer than 2,000 lines of code
+* The source file is organized with **documentation** comment, **package** declaration, followed by a **class** comment, imports grouped (static last), class/interface signature and so on as shown below
 
