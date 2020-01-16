@@ -4,12 +4,12 @@ https://www.codejava.net/coding/10-java-core-best-practices-every-java-programme
 
 https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-beginners.html
 
-## Source Files
+# Source Files
 * A file should be fewer than 2,000 lines of code
 
 * The source file is organized with `documentation` comment, `package` declaration, followed by a `class` comment, imports grouped (static last), class/interface signature
 
-## Naming
+# Naming
 * **File Names** should be `CamelCase` ending with `.Java` matching the class name
 
 * **Methods** should be `verbs` in mixed case, capitalizing each internal word i.e., `run();` or `runFast();`
@@ -18,7 +18,7 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 
 * **Variables** describe what the variable contains, attempt to keep the name short and avoid using metadata within the name
 
-## Prefer and Avoid
+# Prefer and Avoid
 * **Indentation:** stick to tabs and stay consistent, spacing is important to make your code legible
 * **Line Length:** Up to 70 to 120 characters, depending on the affect on its readability. Avoid horizontal scrolling within your code
-# Methods
+## Methods
