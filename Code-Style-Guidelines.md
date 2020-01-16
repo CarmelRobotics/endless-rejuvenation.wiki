@@ -10,4 +10,6 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 
 # Naming
 * **File Names** should be `CamelCase` ending with `.Java` matching the class name
-* **Methods** should be `verbs` in mixed case capitalizing each internal word i.e., `run();` or `runFast();`
+* **Methods** should be `verbs` in mixed case, capitalizing each internal word i.e., `run();` or `runFast();`
+* **Constants** should be `uppercase` with an underscore between each word, for example `int MIN_WIDTH = 44;`
+* 
