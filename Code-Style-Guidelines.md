@@ -7,7 +7,7 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 # Source Files
 * A file should be fewer than 2,000 lines of code
 
-* The source file is organized with **documentation** comment, **package** declaration, followed by a **class** comment, imports grouped (static last), class/interface signature
+* The source file is organized with `documentation` comment, `package` declaration, followed by a `class` comment, imports grouped (static last), class/interface signature
 
 # Naming
 * **File Names** should be `CamelCase` ending with `.Java` matching the class name
