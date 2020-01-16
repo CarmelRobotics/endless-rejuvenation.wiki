@@ -1,4 +1,4 @@
-### Welcome to the endless-rejuvenation wiki!
+### Welcome to the Endless-Rejuvenation wiki!
 This is a general reference for this repository. Below are guidelines to follow when working on this repository.
 
 [Contribution Guidelines](./Contributing)
