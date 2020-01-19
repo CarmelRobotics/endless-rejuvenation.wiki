@@ -36,4 +36,10 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
       statements;
   }
 ```
-* **Exception Messages** 
+* **Exception Messages:** avoid overly long and poorly indented messages. Here is a recommended practice:
+```
+throw new IllegalStateException("Failed to process"
+    + " request " + request.getId()
+    + " for user " + user.getId()
+    + " query: '" + query.getText() + "'");
+```
