@@ -25,16 +25,16 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 `alpha = (aLongBooleanExpression) ? beta : gamma`
 * **Switches** are another shortened version of if else statements. Always have a default case even w/out code. Here is a recommended practice: 
 ```
-  switch(myAnswer) {
-    case 1:
-      statements;
-      break;
-    case 2:
-      statements;
-      break;
-    default:
-      statements;
-  }
+switch(myAnswer) {
+  case 1:
+    statements;
+    break;
+  case 2:
+    statements;
+    break;
+  default:
+    statements;
+}
 ```
 * **Exception Messages:** avoid overly long and poorly indented messages. Here is a recommended practice:
 ```
