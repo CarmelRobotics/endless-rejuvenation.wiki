@@ -24,7 +24,8 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 * **Ternary Operators** are essentially shortened forms of if else statements that take three operands. Here is a recommended practice: 
 `alpha = (aLongBooleanExpression) ? beta : gamma`
 * **Switches** are another shortened version of if else statements. Here is a recommended practice: 
-```switch(myAnswer) {
+```
+switch(myAnswer) {
   case 1:
     statements;
     break;
@@ -33,4 +34,5 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
     break;
   default:
     statements;
-} ```
+}
+```
