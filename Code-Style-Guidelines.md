@@ -23,16 +23,17 @@ https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-begin
 * **Line Length:** Up to 70 to 120 characters, depending on the affect on its readability. Avoid horizontal scrolling within your code. Also place line breaks after commas or operators
 * **Ternary Operators** are essentially shortened forms of if else statements that take three operands. Here is a recommended practice: 
 `alpha = (aLongBooleanExpression) ? beta : gamma`
-* **Switches** are another shortened version of if else statements. Here is a recommended practice: 
+* **Switches** are another shortened version of if else statements. Always have a default case even w/out code. Here is a recommended practice: 
 ```
-switch(myAnswer) {
-  case 1:
-    statements;
-    break;
-  case 2:
-    statements;
-    break;
-  default:
-    statements;
-}
+  switch(myAnswer) {
+    case 1:
+      statements;
+      break;
+    case 2:
+      statements;
+      break;
+    default:
+      statements;
+  }
 ```
+* **
