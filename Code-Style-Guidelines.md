@@ -4,6 +4,8 @@ https://www.codejava.net/coding/10-java-core-best-practices-every-java-programme
 
 https://www.javacodegeeks.com/2015/06/java-programming-tips-best-practices-beginners.html
 
+//predicates are a generic functional interface representing a single argument function that returns a boolean
+
 # Source Files
 * A file should be fewer than 2,000 lines of code
 
