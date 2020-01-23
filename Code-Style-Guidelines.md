@@ -1,7 +1,3 @@
-
-
-//predicates are a generic functional interface representing a single argument function that returns a boolean
-
 # Source Files
 * A file should be fewer than 2,000 lines of code
 
@@ -43,4 +39,4 @@ throw new IllegalStateException("Failed to process"
 ```
 * **Iterators and Streams:** remember to ident consistently to make the debugging process easier. The difference between the two is that Iterators are used to traverse and allow modification to arrays or strings, while Streams are non-interfering
 
-* **Magic Rule:** When in doubt always look it up, if still stumped then ask a fellow teammate
+* *Magic Rule:* When in doubt always look it up, if still stumped then ask a fellow teammate
