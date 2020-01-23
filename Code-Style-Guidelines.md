@@ -41,4 +41,4 @@ throw new IllegalStateException("Failed to process"
     + " for user " + user.getId()
     + " query: '" + query.getText() + "'");
 ```
-* **Iterators and Streams:** remember to ident consistently to make the debugging process easier. The difference between the two is that Iterators are used to traverse 
+* **Iterators and Streams:** remember to ident consistently to make the debugging process easier. The difference between the two is that Iterators are used to traverse and allow modification to arrays or strings, while Streams are non-interfering
