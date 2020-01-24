@@ -51,6 +51,7 @@ public void doSomething() {
 }
 ```
 
-* **Spacing and Line Breaks:**
+* **Spacing and Line Breaks:** 
+  *
 
 * *Magic Rule:* When in doubt always look it up, if still stumped then ask a fellow teammate
