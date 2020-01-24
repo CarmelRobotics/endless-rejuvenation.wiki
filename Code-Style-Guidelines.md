@@ -1,3 +1,4 @@
+*Magic Rule:* When in doubt always look it up, if still stumped then ask a fellow teammate
 # Source Files
 * A file should be fewer than 2,000 lines of code
 
@@ -63,5 +64,3 @@ public void doSomething() {
 
 * **Spacing and Line Breaks:** 
   * 
-
-* *Magic Rule:* When in doubt always look it up, if still stumped then ask a fellow teammate
