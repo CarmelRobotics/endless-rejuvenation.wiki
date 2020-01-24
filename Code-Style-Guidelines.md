@@ -16,8 +16,8 @@
 * **Indentation:** Spacing is *very* important to make your code legible
   * Stick to tabs and stay consistent
 * **Line Length:** 
-  * Up to 70 to 120 characters, depending on the affect on its readability
   * Avoid horizontal scrolling within your code
+  * Up to 70 to 120 characters, depending on the affect on its readability
   * Place line breaks after commas or operators
 * **Ternary Operators** are essentially shortened forms of if else statements that take three operands. Here is a recommended practice: 
 `alpha = (aLongBooleanExpression) ? beta : gamma`
@@ -47,9 +47,9 @@ throw new IllegalStateException("Failed to process"
   * Remember to ident consistently to make the debugging process easier
 
 * **Declarations and Assignments:** 
-  * One declaration or assignment per line is recommended
   * *Avoid* local declarations that have the same name of higher-level declarations
-  * Declarations should always be at the beginning of blocks i.e.: 
+  * One declaration or assignment per line is recommended
+  * Declarations should always be at the beginning of blocks, here is an example:
 ```
 public void doSomething() {
   int APPLE = 1; // beginning of doSomething block
