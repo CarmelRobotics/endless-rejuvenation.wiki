@@ -39,17 +39,18 @@ throw new IllegalStateException("Failed to process"
 ```
 * **Iterators and Streams:** remember to ident consistently to make the debugging process easier. The difference between the two is that Iterators are used to traverse and allow modification to arrays or strings, while Streams are non-interfering
 
-* **Declarations and Assignments:** One declaration or assignment per line is recommended, also declarations should always be at the beginning of blocks i.e.: 
+* **Declarations and Assignments:** One declaration or assignment per line is recommended. *Avoid* local declarations that have the same name of higher-level declarations, also declarations should always be at the beginning of blocks i.e.: 
 ```
 public void doSomething() {
   int apple; // beginning of doSomething block
-  if (condition){
+  if (condition) {
     int banana; // beginning of if block
+    int apple; // AVOID THIS
     statements;
   }
 }
 ```
 
-* **:**
+* **Spacing and Line Breaks:**
 
 * *Magic Rule:* When in doubt always look it up, if still stumped then ask a fellow teammate
