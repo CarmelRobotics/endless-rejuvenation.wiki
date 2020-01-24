@@ -41,7 +41,13 @@ throw new IllegalStateException("Failed to process"
 
 * **Declarations and Assignments:** One declaration or assignment per line is recommended, also declarations should always be at the beginning of blocks i.e.: 
 ```
-
+public void doSomething() {
+  int apple; // beginning of doSomething block
+  if (condition){
+    int banana; // beginning of if block
+    statements;
+  }
+}
 ```
 
 * **:**
