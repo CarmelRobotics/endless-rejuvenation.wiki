@@ -55,12 +55,15 @@ throw new IllegalStateException("Failed to process"
 public void doSomething() {
   int APPLE = 1; // beginning of doSomething block
   if (condition) {
-    int banana = 2; // beginning of if block
-    int apple = 3; // AVOID THIS
+    int BANANA = 2; // beginning of if block
+    int APPLE = 3; // AVOID THIS
     statements;
   }
 }
 ```
 
 * **Spacing and Line Breaks:** 
-  * 
+  * Avoid removing lines of code or blank space at the expense of readability
+  * 1 blank line between methods and 2 black lines after constructors, static blocks, and inner classes are recommended
+  * Always space pad operators i.e., `int apple = a + b + 1;`
+  * Open brace "{" appears at the end of the same line as the declaration or method, and the closing brace "}" is indented on its own line
