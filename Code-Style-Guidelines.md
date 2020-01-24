@@ -56,7 +56,7 @@ public void doSomething() {
   int APPLE = 1; // beginning of doSomething block
   if (condition) {
     int BANANA = 2; // beginning of if block
-    int APPLE = 3; // *AVOID* THIS
+    int APPLE = 3; // AVOID THIS
     statements;
   }
 }
