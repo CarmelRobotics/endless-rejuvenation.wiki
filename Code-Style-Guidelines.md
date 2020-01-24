@@ -39,4 +39,11 @@ throw new IllegalStateException("Failed to process"
 ```
 * **Iterators and Streams:** remember to ident consistently to make the debugging process easier. The difference between the two is that Iterators are used to traverse and allow modification to arrays or strings, while Streams are non-interfering
 
+* **Declarations and Assignments:** One declaration or assignment per line is recommended, also declarations should always be at the beginning of blocks i.e.: 
+```
+
+```
+
+* **:**
+
 * *Magic Rule:* When in doubt always look it up, if still stumped then ask a fellow teammate
