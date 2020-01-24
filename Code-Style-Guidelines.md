@@ -24,7 +24,7 @@
 * **Switches** are another shortened version of if else statements
   * Always have a default case even w/out code. Here is a recommended practice: 
 ```
-switch(myAnswer) {
+switch (myAnswer) {
   case 1:
     statements;
     break;
@@ -62,6 +62,6 @@ public void doSomething() {
 ```
 
 * **Spacing and Line Breaks:** 
-  * dadfs
+  * 
 
 * *Magic Rule:* When in doubt always look it up, if still stumped then ask a fellow teammate
