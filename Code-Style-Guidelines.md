@@ -11,13 +11,13 @@
 
 * **Constants** should be `uppercase` with an underscore between each word i.e., `int MIN_WIDTH = 44;`
 
-* **Variables** `describe` what the variable contains, attempt to keep the name `short` and avoid using metadata within the name
+* **Variables** `describe` what the variable contains, attempt to keep the name `short` and *avoid* using metadata within the name
 
 # Prefer and Avoid
 * **Indentation:** Spacing is *very* important to make your code legible
   * Stick to tabs and stay consistent
 * **Line Length:** 
-  * Avoid horizontal scrolling within your code
+  * *Avoid* horizontal scrolling within your code
   * Up to 70 to 120 characters, depending on the affect on its readability
   * Place line breaks after commas or operators
 * **Ternary Operators** are essentially shortened forms of if else statements that take three operands. Here is a recommended practice: 
@@ -37,7 +37,7 @@ switch (myAnswer) {
 }
 ```
 * **Exception Messages:** 
-  * Avoid overly long and poorly indented messages. Here is a recommended practice:
+  * *Avoid* overly long and poorly indented messages. Here is a recommended practice:
 ```
 throw new IllegalStateException("Failed to process"
     + " request " + request.getId()
@@ -56,14 +56,14 @@ public void doSomething() {
   int APPLE = 1; // beginning of doSomething block
   if (condition) {
     int BANANA = 2; // beginning of if block
-    int APPLE = 3; // AVOID THIS
+    int APPLE = 3; // *AVOID* THIS
     statements;
   }
 }
 ```
 
 * **Spacing and Line Breaks:** 
-  * Avoid removing lines of code or blank space at the expense of readability
+  * *Avoid* removing lines of code or blank space at the expense of readability
   * 1 blank line between methods and 2 black lines after constructors, static blocks, and inner classes are recommended
   * Always space pad operators i.e., `int apple = a + b + 1;`
   * Open brace "{" appears at the end of the same line as the declaration or method, and the closing brace "}" is indented on its own line
