@@ -69,7 +69,7 @@ public void doSomething() {
   * Open brace "{" appears at the end of the same line as the declaration or method, and the closing brace "}" is indented on its own line
 * **Documentation and Comments:** Comments should be used to give overviews of code and provide additional info not available within the code
 ```
-   *Avoid* too many comments, if you feel compelled to add a comment
-   , consider rewriting the code to make it clearer
+   *Avoid* too many comments, if you feel compelled to add a comment, consider 
+   rewriting the code to make it clearer
 ```
 * **Documentation:** the purpose of this is to generate API documentation in HTML format from Java source code. Make sure it starts `/** and ends with **/ `
