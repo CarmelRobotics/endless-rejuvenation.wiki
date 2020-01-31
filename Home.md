@@ -4,3 +4,5 @@ This is a general reference for this repository. Below are guidelines to follow 
 [Contribution Guidelines](./Contributing)
 
 [Code Style Guidelines](./Code-Style-Guidelines)
+
+[Guide to Electronics](./Guide-to-Electronics)
