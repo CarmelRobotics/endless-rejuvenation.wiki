@@ -68,10 +68,8 @@ public void doSomething() {
   * Always space pad operators i.e., `int apple = a + b + 1;`
   * Open brace "{" appears at the end of the same line as the declaration or method, and the closing brace "}" is indented on its own line
 * **Comments:** Comments should be used to give overviews of code and provide additional info not available within the code
-```
-   *Avoid* too many comments, if you feel compelled to add a comment, consider 
-   rewriting the code to make it clearer
-```
+   ### *Avoid* too many comments, if you feel compelled to add a comment, consider rewriting the code to make it clearer
+
 * **Documentation:** the purpose of this is to generate API documentation in HTML format from your java code. 
   * Make sure it starts with `/**` and ends with `**/ ` Here are some key `tags` that you can use to enhance the quality of your documentation:
 ```
