@@ -67,3 +67,8 @@ public void doSomething() {
   * 1 blank line between methods and 2 black lines after constructors, static blocks, and inner classes are recommended
   * Always space pad operators i.e., `int apple = a + b + 1;`
   * Open brace "{" appears at the end of the same line as the declaration or method, and the closing brace "}" is indented on its own line
+* **Documentation and Comments:** Comments should be used to give overviews of code and provide additional info not available within the code
+```
+   *Avoid* too many comments, if you feel compelled to add a comment, consider rewriting the code to make it clearer
+```
+* **
