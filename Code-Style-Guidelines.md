@@ -74,13 +74,13 @@ public void doSomething() {
 ```
 * **Documentation:** the purpose of this is to generate API documentation in HTML format from your java code. Make sure it starts with `/**` and ends with `**/ ` Here are some key `tags` that you can use to enhance the quality of your documentation:
 ```
-@author              => @author Raf
-@code                => {@code A<B>C} 
-@deprecated          => @deprecated deprecation-message 
-@exception           => @exception IOException thrown when 
-@link                => {@link package.class#member label} 
-@param               => @param parameter-name description 
-@return              => What the method returns
-@see                 => @see "string" OR @see <a ...></a>
-@since               => To indicate the version when a publicly accessible method is added
+   @author              => @author Raf
+   @code                => {@code A<B>C} 
+   @deprecated          => @deprecated deprecation-message 
+   @exception           => @exception IOException thrown when 
+   @link                => {@link package.class#member label} 
+   @param               => @param parameter-name description 
+   @return              => What the method returns
+   @see                 => @see "string" OR @see <a ...></a>
+   @since               => To indicate the version when a publicly accessible method is added
 ```
