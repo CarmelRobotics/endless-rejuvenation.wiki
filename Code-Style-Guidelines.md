@@ -71,4 +71,4 @@ public void doSomething() {
 ```
    *Avoid* too many comments, if you feel compelled to add a comment, consider rewriting the code to make it clearer
 ```
-* **
+* **Documentation:** the purpose of this is to generate API documentation in HTML format from Java source code. Make sure `/** and end with **/ `
