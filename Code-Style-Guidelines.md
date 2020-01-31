@@ -44,8 +44,6 @@ throw new IllegalStateException("Failed to process"
     + " for user " + user.getId()
     + " query: '" + query.getText() + "'");
 ```
-* **Iterators and Streams:** The difference between the two is that Iterators are used to traverse and allow modification to arrays or strings, while Streams are non-interfering
-  * Remember to ident consistently to make the debugging process easier
 
 * **Declarations and Assignments:** 
   * *Avoid* local declarations that have the same name of higher-level declarations
@@ -92,4 +90,10 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
 String bad = new String("Hello World!");
 String good = String("Hello World!");
 ```
-* 
+# Comparisons
+* **Iterators and Streams:** The difference between the two is that Iterators are used to traverse and allow modification to arrays or strings, while Streams are non-interfering
+  * Remember to ident consistently to make the debugging process easier
+* **Arrays and Array Lists**
+  * Arrays have fixed size but array lists have variable sizes. Since the size of arrays are fixed, the memory gets allocated at the time of declaration. Therefore, arrays are very fast.
+  * It is much easier to add or remove elements from array lists than arrays
+  * Arrays can be multi-dimensional, but array lists can only be one dimension
