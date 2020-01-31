@@ -84,3 +84,4 @@ public void doSomething() {
    @see                => @see "string" OR @see <a ...></a>
    @since              => To indicate the version when a publicly accessible method is added
 ```
+For more info on writing documentation visit this link: https://www.oracle.com/technetwork/java/javase/tech/index-137868.html
