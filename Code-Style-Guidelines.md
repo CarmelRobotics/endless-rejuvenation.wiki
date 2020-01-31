@@ -85,3 +85,7 @@ public void doSomething() {
    @since              => To indicate the version when a publicly accessible method is added
 ```
 For more info on writing documentation visit this link: https://www.oracle.com/technetwork/java/javase/tech/index-137868.html
+# A few more points
+* Always use `@override` annotation when overriding
+* Encourage use of `@nullable` when field or method returns null
+* 
