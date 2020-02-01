@@ -101,3 +101,4 @@ String bad = new String("Hello World!");
 String good = String("Hello World!");
 ```
 * ** :**
+### Just remember: Every great programmer is just a great researcher
