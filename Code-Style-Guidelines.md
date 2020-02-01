@@ -92,8 +92,8 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
 
 
 # A few more points
-* Always use `@override` annotation when overriding
-* Encourage use of `@nullable` when field or method returns null
+* Always use `@Override` annotation when overriding
+* Encourage use of `@Nullable` when field or method returns null
 * While instantiating a String object, constructors should be avoided and instantiation should happen directly. For example: 
 ```
 String bad = new String("Hello World!");
