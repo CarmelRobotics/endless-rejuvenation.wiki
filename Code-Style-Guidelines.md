@@ -83,7 +83,7 @@ public void doSomething() {
 ```
 For more info on writing documentation visit this link: https://www.oracle.com/technetwork/java/javase/tech/index-137868.html
 
-# Comparisons
+# Comparisons and Explanations
 * **Iterators and Streams:** The difference between the two is that Iterators are used to traverse and allow modification to arrays or strings, while Streams are non-interfering
   * Remember to ident consistently to make the debugging process easier
 * **Arrays and Array Lists**
@@ -91,7 +91,23 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
   * It is much easier to add or remove elements from array lists than arrays
   * Arrays can be multi-dimensional, but array lists can only be one dimension
 * **Abstract Class and Object Class:** Abtract classes are used to define characteristics, whereas object classes are used to define its properties and behaviors
-
+* **Try, Catch, Throw, and Finally:**
+  * Try is a statement that define a block of code to be tested for errors while it is being executed
+  * Catch is a statement that defines a block of code to be executed if an error occurs in the try block
+  * Throw allows you to create a custom error that will appear in the terminal, use outside of a try and catch
+    `throw new PreferredException("Preferred output");`
+  * Finally is a statement that executes after try and catch, regardless of the result
+   ```
+    try {
+       // block of code
+    }
+    catch (Exception e) {
+       // output something to alert an error occurred
+    }
+    finally {
+      System.out.println("Try catch finished");
+    }
+   ```
 # A few more points
 * Always use `@Override` annotation when overriding
 * Encourage use of `@Nullable` when field or method returns null
