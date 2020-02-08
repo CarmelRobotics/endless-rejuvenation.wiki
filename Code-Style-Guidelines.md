@@ -116,5 +116,5 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
 String bad = new String("Hello World!");
 String good = String("Hello World!");
 ```
-* ** :**
+
 ## Keep In Mind: Every great programmer is just a great researcher
