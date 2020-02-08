@@ -108,6 +108,8 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
       System.out.println("Try catch finished");
     }
    ```
+* Difference between single quotes and double quotes: single quotes when concatenating using '+', will output the primitive conversion which is in number, while double quotes in the same situation will output the letters
+
 # A few more points
 * Always use `@Override` annotation when overriding
 * Encourage use of `@Nullable` when field or method returns null
