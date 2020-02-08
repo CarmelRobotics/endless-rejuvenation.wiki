@@ -97,7 +97,7 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
   * Catch is a statement that defines a block of code to be executed if an error occurs in the try block
   * Throw allows you to create a custom error that will appear in the terminal, use outside of a try and catch
     `throw new PreferredException("Preferred output");`
-  * Finally is a statement that executes after try and catch, regardless of the result
+  * Finally is a statement that executes after try and catch, regardless of the result. When dealing with large amounts of code, attempt to implement finally as much as possible to prevent memory leaks
    ```
     try {
        // block of code
