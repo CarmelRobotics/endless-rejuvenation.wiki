@@ -24,6 +24,7 @@
 `alpha = (aLongBooleanExpression) ? beta : gamma`
 * **Switches** are another shortened version of if else statements
   * Always have a default case even w/out code. Here is a recommended practice: 
+
 ``` https://guides.github.com/features/mastering-markdown/
 switch (myAnswer) {
   case 1:
