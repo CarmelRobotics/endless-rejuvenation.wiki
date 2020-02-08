@@ -90,7 +90,7 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
   * Arrays have fixed size but array lists have variable sizes. Since the size of arrays are fixed, the memory gets allocated at the time of declaration. Therefore, arrays are very fast.
   * It is much easier to add or remove elements from array lists than arrays
   * Arrays can be multi-dimensional, but array lists can only be one dimension
-* **Abstract Class and Object Class:** 
+* **Abstract Class and Object Class:** Abtract classes are used to define characteristics, whereas object classes are used to define its properties and behaviors
 
 # A few more points
 * Always use `@Override` annotation when overriding
@@ -102,6 +102,3 @@ String good = String("Hello World!");
 ```
 * ** :**
 ## Keep In Mind: Every great programmer is just a great researcher
-`
-f
-`
