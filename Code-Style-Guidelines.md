@@ -9,7 +9,7 @@
 
 * **Methods** should be `verbs` in mixed case, capitalizing each internal word i.e., `run();` or `runFast();`
 
-* **Constants** should be `uppercase` with an underscore between each word i.e., `int MIN_WIDTH = 44;`
+* **Constants** should be `UPPERCASE` with an underscore between each word i.e., `int MIN_WIDTH = 44;`
 
 * **Variables** `describe` what the variable contains, attempt to keep the name `short` and *avoid* using metadata within the name
 
