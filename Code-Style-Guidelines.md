@@ -20,6 +20,7 @@
   * *Avoid* horizontal scrolling within your code
   * Up to 70 to 120 characters, depending on the affect on its readability
   * Place line breaks after commas or operators
+
 * **Ternary Operators** are essentially shortened forms of if else statements that take three operands. Here is a recommended practice: 
 `alpha = (aLongBooleanExpression) ? beta : gamma`
 * **Switches** are another shortened version of if else statements
@@ -110,7 +111,7 @@ For more info on writing documentation visit this link: https://www.oracle.com/t
     }
    ```
 * Difference between single quotes and double quotes: single quotes when concatenating using '+', will output the primitive conversion which is in number, while double quotes in the same situation will output the letters
-
+* Lambdas: 
 # A few more points
 * Always use `@Override` annotation when overriding
 * Encourage use of `@Nullable` when field or method returns null
