@@ -6,3 +6,19 @@
 The roboRIO is the brain of any robot. Code is uploaded to the roboRIO through either the ethernet port, or through a USB connector. There are several ports on the roboRIO that take various inputs and outputs. Conveniently enough these are well labeled on the roboRIO, and in the above diagram.
 #### Resources:
 [Manual](http://www.ni.com/pdf/manuals/374474a.pdf)
+[Specifications](http://www.ni.com/pdf/manuals/374661a.pdf)
+
+## Network Node:
+A connection point that can receive, create, store, or send data along distributed network routes.
+## PWMs:
+PWMs are where speed controllers connect to the roboRIO.
+## DIOs:
+DIO stands for digital input output. These ports are how limit switches and three way switches can be read. 
+## CAN:
+This is where encoders are plugged in. Sometimes a bus is attached to allow for multiple encoders.
+## Relay Control/Relay Outputs:
+Relay outputs are used for on/off control of motors or other mechanisms. 
+## Analog Inputs:
+Analog inputs sample the analog channels in a round robin fashion and then average the samples to provide the value that is used by the program.
+## SPI (Serial Peripheral Interface):
+Used for interfacing with certain sensors like the Gyro.
