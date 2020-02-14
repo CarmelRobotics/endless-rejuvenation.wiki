@@ -4,6 +4,10 @@ The roboRIO is the brain of any robot. Code is uploaded to the roboRIO through e
 #### Resources:
 [Manual](http://www.ni.com/pdf/manuals/374474a.pdf)
 [Specifications](http://www.ni.com/pdf/manuals/374661a.pdf)
+| __Animals__ | __Sports__ | __Fruits__ |
+|-------------|------------|------------|
+| Cat         | Soccer     | Apple      |
+| Dog         | Basketball | Orange     |
 
 ### Network Node:
 A connection point that can receive, create, store, or send data along distributed network routes.
