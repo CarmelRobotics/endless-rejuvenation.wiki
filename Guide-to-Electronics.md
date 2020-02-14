@@ -22,3 +22,8 @@ Relay outputs are used for on/off control of motors or other mechanisms.
 Analog inputs sample the analog channels in a round robin fashion and then average the samples to provide the value that is used by the program.
 ## SPI (Serial Peripheral Interface):
 Used for interfacing with certain sensors like the Gyro.
+## FC Port (Fibre Channel):
+A hardware pathway into and out of a node that performs data communications over a FC channel.
+## RSL (Robot Signal Light):
+Acts as a signal to whether the robot is connected to the FCS, in teleop mode
+
