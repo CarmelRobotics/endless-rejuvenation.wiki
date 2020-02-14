@@ -31,4 +31,6 @@ Acts as a signal to whether the robot is connected to the FCS, in teleop mode
 The radio, or bridge as it sometimes called, is the communication device for the Robot. The bridge emits a WiFi signal. Before doing anything else, it is necessary to image your radio, in similar fashion to the roboRIO.
 #### Resources:
 [Purchase Page](https://www.andymark.com/products/open-mesh-om5p-ac-dual-band-1-17-gbps-access-point-radio)
-
+## VictorXP / VictorSPX
+![](https://www.vexrobotics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/1/217-9090.jpg)
+The Victor SP is the most used speed controller. Speed controllers connect to motors, and as the name suggests, control the speed of the motors. These are plugged into a PWM slot in the motherboard, and receive signals from there.
