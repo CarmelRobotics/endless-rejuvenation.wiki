@@ -5,7 +5,7 @@ The roboRIO is the brain of any robot. Code is uploaded to the roboRIO through e
 [Manual](http://www.ni.com/pdf/manuals/374474a.pdf)
 [Specifications](http://www.ni.com/pdf/manuals/374661a.pdf)
 /***
-|  _______________Power_______________  |
+| ____________ | __Power__ | __________ |
 |-------------|------------|------------|
 | Cat         | Soccer     | Apple      |
 | Cat         | Soccer     | Apple      |
