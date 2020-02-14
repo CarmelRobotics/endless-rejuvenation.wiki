@@ -55,4 +55,5 @@ The pneumatics control module is similar to the voltage regulator module in appe
 ## Voltage Regulator Manual
 ![](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/PDP/vrm.png)
 The voltage regulator module is a DC to DC converter that is capable of both boost and buck voltage regulation. The VRM also provides access to different constant voltages for custom sensors, cameras, or applications. 
+#### Resources:
 [User's Manual](http://www.ctr-electronics.com/VRM%20User's%20Guide.pdf)
