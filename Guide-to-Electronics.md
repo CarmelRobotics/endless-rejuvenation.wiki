@@ -28,3 +28,7 @@ A hardware pathway into and out of a node that performs data communications over
 Acts as a signal to whether the robot is connected to the FCS, in teleop mode
 ## Radio / Bridge
 ![](https://s3.amazonaws.com/screensteps_live/image_assets/assets/000/295/302/original/b23f2b0c-053e-43cc-b7b0-dcd259993955.png?1483918602)
+The radio, or bridge as it sometimes called, is the communication device for the Robot. The bridge emits a WiFi signal. Before doing anything else, it is necessary to image your radio, in similar fashion to the roboRIO.
+#### Resources:
+[Purchase Page](https://www.andymark.com/products/open-mesh-om5p-ac-dual-band-1-17-gbps-access-point-radio)
+
