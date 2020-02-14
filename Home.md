@@ -1,5 +1,6 @@
-### Welcome to the Endless-Rejuvenation Wiki!
-This is a general reference for this repository. Below are guidelines to follow when working on this repository.
+### Welcome to the Endless-Rejuvenation Wiki for Team 2035!
+
+![](https://i.ytimg.com/vi/jZbdyyfsECs/hqdefault.jpg)
 
 [Code Style Guidelines](./Code-Style-Guidelines)
 
