@@ -34,3 +34,25 @@ The radio, or bridge as it sometimes called, is the communication device for the
 ## VictorXP / VictorSPX
 ![](https://www.vexrobotics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/1/217-9090.jpg)
 The Victor SP is the most used speed controller. Speed controllers connect to motors, and as the name suggests, control the speed of the motors. These are plugged into a PWM slot in the motherboard, and receive signals from there.
+#### Resources:
+[Manual](https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/VictorSP.html)
+[SP Manual](https://www.ctr-electronics.com/downloads/pdf/Victor-SP-Quick-Start-Guide.pdf)
+[SPX Info Sheet](https://content.vexrobotics.com/vexpro/pdf/VictorSPX-InfoSheet-20171129.pdf)
+[SPX Purchase Page](https://www.vexrobotics.com/217-9191.html)
+## Talon SRX:
+![](https://www.vexrobotics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/1/217-8080.jpg)
+The Talon SRX is the secondary speed controller. The primary difference between the Talon and the Victor is that the Talon has an attached encoder (see encoders).
+#### Resources:
+[Manual](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
+[API](https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/Talon.html)
+[CTR API](http://www.ctr-electronics.com/downloads/api/java/html/classcom_1_1ctre_1_1phoenix_1_1motorcontrol_1_1can_1_1_talon_s_r_x.html)
+[Purchase Page](https://www.vexrobotics.com/217-8080.html)
+## Pneumatic Control Module
+![](https://www.vexrobotics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/1/217-4243.jpg)
+The pneumatics control module is similar to the voltage regulator module in appearance, however, it serves a different purpose. The PCM is the hub for Pneumatic elements (solenoids).
+#### Resources:
+[User's Manual](http://www.ctr-electronics.com/PCM%20User's%20Guide.pdf)
+## Voltage Regulator Manual
+![](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/PDP/vrm.png)
+The voltage regulator module is a DC to DC converter that is capable of both boost and buck voltage regulation. The VRM also provides access to different constant voltages for custom sensors, cameras, or applications. 
+[User's Manual](http://www.ctr-electronics.com/VRM%20User's%20Guide.pdf)
