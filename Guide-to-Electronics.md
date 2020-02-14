@@ -8,22 +8,23 @@ The roboRIO is the brain of any robot. Code is uploaded to the roboRIO through e
 [Manual](http://www.ni.com/pdf/manuals/374474a.pdf)
 [Specifications](http://www.ni.com/pdf/manuals/374661a.pdf)
 
-## Network Node:
+### Network Node:
 A connection point that can receive, create, store, or send data along distributed network routes.
-## PWMs:
+### PWMs:
 PWMs are where speed controllers connect to the roboRIO.
-## DIOs:
+### DIOs:
 DIO stands for digital input output. These ports are how limit switches and three way switches can be read. 
-## CAN:
+### CAN:
 This is where encoders are plugged in. Sometimes a bus is attached to allow for multiple encoders.
 ## Relay Control/Relay Outputs:
 Relay outputs are used for on/off control of motors or other mechanisms. 
-## Analog Inputs:
+### Analog Inputs:
 Analog inputs sample the analog channels in a round robin fashion and then average the samples to provide the value that is used by the program.
-## SPI (Serial Peripheral Interface):
+### SPI (Serial Peripheral Interface):
 Used for interfacing with certain sensors like the Gyro.
-## FC Port (Fibre Channel):
+### FC Port (Fibre Channel):
 A hardware pathway into and out of a node that performs data communications over a FC channel.
-## RSL (Robot Signal Light):
+### RSL (Robot Signal Light):
 Acts as a signal to whether the robot is connected to the FCS, in teleop mode
-
+## Radio / Bridge
+![](https://s3.amazonaws.com/screensteps_live/image_assets/assets/000/295/302/original/b23f2b0c-053e-43cc-b7b0-dcd259993955.png?1483918602)
